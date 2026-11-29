@@ -31,7 +31,7 @@
         android:background="#A52A2A"
         android:gravity="center"
         android:paddingBottom="15dp"
-        android:text="Autor: Imię i nazwisko"
+        android:text="Autor: Oliwia Borkowska"
         android:textColor="#FFFFFF"
         android:textSize="17sp" />
 
